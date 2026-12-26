@@ -1,3 +1,5 @@
+![Pixel art of a cargo ship and cranes at sunset](harbour.png)
+
 # Hi, I'm Mahfuzur
 
 I'm learning **C# and Unity** to explore gameplay programming and simulation. I like working out how a small change in the rules affects the choices a player makes.
