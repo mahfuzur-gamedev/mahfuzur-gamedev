@@ -1,29 +1,20 @@
-## Hi, I'm Mahfuzur
+# Hi, I'm Mahfuzur
 
-I'm starting a **BEng in Game Technologies at Xamk** (Kotka, Finland) in January 2027. Right now I'm in Bangladesh, working through the fundamentals before I get there.
+I'm learning **C# and Unity** to explore gameplay programming and simulation. I like working out how a small change in the rules affects the choices a player makes.
 
-### What I'm doing at the moment
+## One loading bay, two drivers
 
-I'm early in this. I have basic programming experience and I'm currently learning **C#** and **Unity**, working toward finishing and publishing small games rather than collecting half-built projects.
+*A design exercise for the Kotka Port Simulator*
 
-My plan is to build in small, complete pieces — a finished tiny game teaches me more than an ambitious unfinished one. This profile will fill up as that happens.
+The first truck has just left the bay. Truck B has waited five minutes and needs five minutes to unload. Truck C has waited two minutes and needs only two to unload. Who goes next?
 
-### What I'm working toward
+| Player's choice | B's total wait | C's total wait | Combined wait |
+| --- | ---: | ---: | ---: |
+| First arrival (B) | 5 min | 7 min | 12 min |
+| Shorter job (C) | 7 min | 2 min | 9 min |
 
-I'm interested in the technical side of games and I haven't picked a specialisation yet. The degree covers programming, game mathematics and physics, graphics, tools and testing, and I'd rather find my direction by building things in each area than by declaring one now.
+Sending C first saves three minutes overall, but B's driver waits two minutes longer. I'd show both drivers' waits alongside the score and test whether that changes the player's next decision.
 
-Directions I want to explore: gameplay programming · tools and systems · real-time 3D · technical art
+## Finding your way around
 
-### Currently learning
-
-- **C#** — fundamentals, then engine work
-- **Unity** — starting with small complete projects
-- Git — using it as a development log, not just storage
-### Repos on this profile
-
-- Repos prefixed `learn-` are tutorials and exercises — labelled honestly, not presented as my own designs
-- Repos prefixed `tool-` are utilities rather than games
-- Everything else is my own project work
----
-
-📍 Bangladesh → Kotka, Finland (January 2027)
+I use `learn-` for guided exercises and `tool-` for utilities. For original projects, my goal is to show the playable result, the rules behind it and how I tested them.
